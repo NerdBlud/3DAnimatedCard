@@ -1,7 +1,5 @@
 # 3D Interactive Animated Card
 
-![Demo](https://s7.ezgif.com/tmp/ezgif-75e1422d756a3368.gif)
-
 A modern, interactive 3D animated card component built with HTML, CSS, and JavaScript.  
 The card tilts with cursor movement, features layered depth and glow effects, and has smooth animations. Ideal for portfolios, landing pages, or UI showcases.
 
